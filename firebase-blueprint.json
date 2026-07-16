@@ -1,0 +1,23 @@
+{
+  "collections": [
+    {
+      "name": "products",
+      "fields": [
+        { "name": "name", "type": "string" },
+        { "name": "price", "type": "number" },
+        { "name": "category", "type": "string" },
+        { "name": "stock", "type": "number" }
+      ],
+      "indexes": []
+    },
+    {
+      "name": "orders",
+      "fields": [
+        { "name": "total", "type": "number" },
+        { "name": "createdAt", "type": "timestamp" },
+        { "name": "items", "type": "array" }
+      ],
+      "indexes": []
+    }
+  ]
+}

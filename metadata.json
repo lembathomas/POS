@@ -1,0 +1,6 @@
+{
+  "name": "Nexus POS",
+  "description": "A modern Point of Sale SaaS application with dashboard and integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
